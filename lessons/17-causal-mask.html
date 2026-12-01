@@ -314,6 +314,8 @@ jupyter lab ch17_causal_mask.ipynb</code></pre><p>也可以下载后直接用 VS
 <p>顺序：打分（<span class="arithmatex">\(QK^\top\)</span>）→ 缩放（<span class="arithmatex">\(\div\sqrt{d_k}\)</span>，第 8 章）→ <strong>加 mask</strong> → softmax → 按比例取 <span class="arithmatex">\(V\)</span>。mask 一定要加在 <strong>softmax 之前</strong>。</p>
 <p>论文没把 <span class="arithmatex">\(M\)</span> 单独写进公式，只在 L236–L238 说"在 scaled dot-product attention 里把 softmax 的输入设成 −∞"，Figure 2 左图里画成一个可选的 Mask 方框（图只在 PDF 里，文本版 L157 只有图注）。CS336 handout §3.5.4（L1168–L1178）就是这么写的：在 softmax 之前的 <span class="arithmatex">\(QK^\top/\sqrt{d_k}\)</span> 上，把 mask 为 False 的格子加 −∞；§3.5.5（L1223–L1233）规定因果 mask：第 <span class="arithmatex">\(i\)</span> 个词只能看 <span class="arithmatex">\(j \le i\)</span> 的位置。</p>
 <p><strong>一句话</strong>：mask 是一张"能看填 0、要遮填 −∞"的表，在 softmax 之前加到分数表上。</p>
+<p><img alt="因果 mask：给分数表加一张 M，再按行 softmax" src="../figures/17-causal-mask-mask.png" />
+<em>图 17-1 · 左：M 的下三角是 0、右上角是 −∞；右：“咬”那一行加上 M 再 softmax，不再偷看“人”</em></p>
 <h3 id="mask">动画演示：给分数表加 mask</h3>
 <p><img alt="因果 mask" src="../animations/17-causal-mask.gif" /></p>
 <p>可交互版：<a href="../animations/17-causal-mask.html">animations/17-causal-mask.html</a>（要能点按钮、拖滑块，需要用本地服务打开，见 <a href="../animations/index.html">animations/README.md</a>"跑起来看"；滑块调 M 里要遮的格子填多少，拖到最左边是 −∞）。</p>

@@ -109,6 +109,8 @@ jupyter lab ch03_softmax_ratio.ipynb</code></pre><p>也可以下载后直接用 
 <p>模型真正需要的是<strong>比例</strong>：注意力百分之几给小明、百分之几给苹果、百分之几给小红。这些比例<strong>加起来要等于 1</strong>（100%），因为注意力总共就这么多。</p>
 <p>最朴素的办法：<strong>每个分数除以总分</strong>。总分 = 2 + 1 + 5 = 8，小明 = 2 ÷ 8 = 0.25。分数越高，比例越大，而且全部加起来正好是 1。</p>
 <p>softmax 做的就是这件事，只是在"除以总分"之前多了一个步骤（见<a href="../lessons/06-softmax-exp.html">第 6 章</a>）。</p>
+<p><img alt="分数 → 比例：每个分数除以总分" src="../figures/03-softmax-ratio-ratio.png" />
+<em>图 3-1 · 分数 [2, 1, 5] 各除以总分 8，得到 0.25、0.125、0.625，加起来正好是 1</em></p>
 <h3 id="softmax">softmax 是"归一化"吗？</h3>
 <p><strong>是。</strong> softmax 把一组分数变成加起来等于 1 的比例，"归一"就是把总和归成 1。</p>
 <p>但"归一化"这个中文词在深度学习里<strong>指两种不同的东西</strong>，读论文时会碰到：</p>

@@ -140,6 +140,8 @@ jupyter lab ch08_sqrt_dk.ipynb</code></pre><p>也可以下载后直接用 VS Cod
 </tbody>
 </table>
 <p>这就是论文名字里的 <strong>scaled（缩放）</strong>：Scaled Dot-Product Attention = <strong>缩放点积注意力</strong>。</p>
+<p><img alt="向量越长，点积离 0 越远：约 √d" src="../figures/08-sqrt-dk-spread.png" />
+<em>图 8-1 · 左：d 维向量的点积通常离 0 约 √d；右：分数 [8, −8, 3] 不除、除以 8、除以 64 后的 softmax</em></p>
 <h3 id="d_k">为什么不是除以 <span class="arithmatex">\(d_k\)</span></h3>
 <p>除以 64：[0.125, −0.125, 0.047]，差距太小。套 <span class="arithmatex">\(e^{x}\)</span> 后都 ≈ 1，再除以总和 → <strong>[0.37, 0.29, 0.34]</strong>，每个约 1/3。注意力变成平均分配，"有用的被放大"（第 6 章原因 2）的作用没了。</p>
 <table>

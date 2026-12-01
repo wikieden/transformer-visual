@@ -273,6 +273,8 @@ jupyter lab ch20_ffn.ipynb</code></pre><p>也可以下载后直接用 VS Code �
 <p><strong>为什么中间是 2048</strong>：2048 = 512 × 4。CS336 handout L1022–L1024：中间层的宽度 "is typically 4x the input dimensionality"，一般是输入的 4 倍。草稿纸越大，能展开的"特征"越多，这是论文定下的经验值。</p>
 <p><strong>附带一个数字</strong>：<span class="arithmatex">\(W_1\)</span> 有 512 × 2048 ≈ 105 万个数，<span class="arithmatex">\(W_2\)</span> 也一样，一个 FFN 约 210 万个参数。第 10 章的 <span class="arithmatex">\(W^Q\)</span> 只有 512 × 64 ≈ 3.3 万个。所以一层里的大部分参数都在 FFN 里。</p>
 <p><strong>一句话</strong>：FFN 先把 512 个数摊开成 2048 个（4 倍），过 ReLU，再收回 512 个，好和残差相加。</p>
+<p><img alt="FFN：每个词单独过，512 → 2048 → 512" src="../figures/20-ffn-shapes.png" />
+<em>图 20-1 · 每个词单独过 FFN：512 → 2048（ReLU）→ 512，三个词共用同一套 W₁、W₂</em></p>
 <h3 id="relu2026-11-06">第四步：为什么中间非要夹一个 ReLU？（2026-11-06）</h3>
 <p><strong>先看不夹 ReLU 会怎样。</strong> 为了好算，把向量换成一个数、矩阵换成一个数：第一次转换"× 2"，第二次转换"× 3"。</p>
 <ul>
@@ -427,6 +429,8 @@ jupyter lab ch20_ffn.ipynb</code></pre><p>也可以下载后直接用 VS Code �
 </code></pre>
 <p><strong>为什么换</strong>：这是试出来的，不是推出来的。Shazeer 2020 实验发现这类组合在语言模型上效果更好（L1053–L1055），他本人在论文里还写了一句很有名的话，大意是"我们解释不了为什么有效，只能归功于老天保佑"（L1058–L1059）。</p>
 <p><strong>一句话</strong>：SiLU = x × σ(x)，正数大时 ≈ x，负数大时 ≈ 0，和 ReLU 像，但在 0 附近是圆滑的弯，不是硬拐。</p>
+<p><img alt="门卫：ReLU、sigmoid、SiLU" src="../figures/20-ffn-activations.png" />
+<em>图 20-2 · ReLU 一刀切掉负数；sigmoid 压到 0 到 1；SiLU = x · sigmoid(x)，负数那边是平滑的</em></p>
 <h3 id="glu-2026-11-06">第六步：第二处改动：加一道闸门 GLU；⊙ 是逐个相乘（2026-11-06）</h3>
 <p><strong>ReLU 的局限</strong>：ReLU 里"放不放"和"放什么"是<strong>同一个数</strong>决定的：这个数是正的就放它自己，负的就拦。GLU（Gated Linear Unit，带闸门的线性单元）把这两件事<strong>拆成两条路</strong>。</p>
 <p><strong>原始 GLU</strong>（Dauphin et al. 2017，handout Eq. (6)，L1038–L1041）：</p>

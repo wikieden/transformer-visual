@@ -315,6 +315,8 @@ jupyter lab ch14_positional_encoding.ipynb</code></pre><p>也可以下载后直�
 </tr>
 </tbody>
 </table>
+<p><img alt="attention 不看顺序；加上号码牌就分得开" src="../figures/14-positional-encoding-order.png" />
+<em>图 14-1 · 左：不加位置时“咬”给每个词的分数在两句里一样；右：加上号码牌后，“狗”的分数从 4 变成 8</em></p>
 <h3 id="2026-11-05">第四步：号码牌一直往上加，会出什么问题？（2026-11-05）</h3>
 <p>到目前为止的号码牌是 [0, 1]、[0, 2]、[0, 3]……，座位号越大，牌上的数就越大。</p>
 <p>一句话很长时会怎样？第 1000 号座的牌是 <strong>[0, 1000]</strong>。"狗"本身是 [2, 0]，坐到 1000 号座：</p>

@@ -158,6 +158,8 @@ jupyter lab ch24_wrap_up.ipynb</code></pre><p>也可以下载后直接用 VS Cod
 </table>
 <p>论文 base 模型（<span class="arithmatex">\(d_{model}\)</span> = 512、h = 8、<span class="arithmatex">\(d_{ff}\)</span> = 2048、N = 6，Table 3 L454）照这个方法数，结果应该接近表里最后一列 params：<strong>65</strong>（单位是 <span class="arithmatex">\(10^6\)</span>，即 6500 万）。具体怎么算留给题 1。</p>
 <p><strong>一句话</strong>：attention 子层 4d²，FFN 子层 2·d·d_ff，embedding 表 V·d 只算一张；encoder 层一个 attention、decoder 层两个，再乘层数相加。</p>
+<p><img alt="玩具模型的参数怎么分：d_model = 4、h = 2、d_ff = 16、V = 8、N = 2" src="../figures/24-wrap-up-params.png" />
+<em>图 24-1 · 玩具模型 928 个参数：2 个 encoder 层 384、2 个 decoder 层 512、embedding 表 32</em></p>
 <h3 id="warmup-2026-11-08">第二步：warmup 学习率：先慢慢升，再慢慢降（2026-11-08）</h3>
 <p><strong>先说训练在做什么</strong>（细节在 CS336 a1 §4 学）：每一步拿一批句子给模型猜，看它猜错了多少，然后把<strong>每个参数都往"猜得更对"的方向挪一小步</strong>。这一步挪多大，就是<strong>学习率</strong>。负责算"往哪挪、挪多少"的工具叫优化器，论文用的是 Adam（L365）。</p>
 <p><strong>类比：开车起步。</strong> 刚上车时（参数全是随机数），不能一脚油门踩到底，要慢慢加速（warmup）；开顺了以后，越接近目的地越要慢下来，免得冲过头。</p>
@@ -220,6 +222,8 @@ jupyter lab ch24_wrap_up.ipynb</code></pre><p>也可以下载后直接用 VS Cod
 <li>现在的大模型多用 Pre-LN，但 warmup 仍然保留；CS336 a1 要写的是"warmup + cosine 下降"（handout §4.4 L1610 起），形状类似：先直线升，再按余弦曲线降到一个最小值。</li>
 </ul>
 <p><strong>一句话</strong>：学习率是每步调参数的步子大小；论文前 4000 步线性升到最高，之后按 <span class="arithmatex">\(1/\sqrt{\text{step}}\)</span> 慢慢降；热身是为了开头不把随机参数推崩。</p>
+<p><img alt="warmup：先升后降的学习率" src="../figures/24-wrap-up-warmup.png" />
+<em>图 24-2 · 学习率前 4000 步直线升，之后按 1/√step 慢慢降</em></p>
 <h3 id="32026-11-08">第三步：对照原文通读 §3（2026-11-08）</h3>
 <p>24 章讲完，§3 原文（L110–L298）每一句都学过了。下面这张地图把原文按行号切开，对上讲过的章。建议打开 <code>materials/text/papers/attention-is-all-you-need-1706.03762.txt</code>，<strong>一段一段读原文，读完一段先用自己的话复述，再看对应的章核对</strong>；中英对照版见 A2-attention-is-all-you-need-bilingual.md。</p>
 <table>

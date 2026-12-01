@@ -132,6 +132,8 @@ jupyter lab ch13_multi_head.ipynb</code></pre><p>也可以下载后直接用 VS 
 <div class="arithmatex">\[\text{MultiHead}(Q,K,V)=\text{Concat}(\text{head}_1,\dots,\text{head}_8)\,W^O\]</div>
 <p><strong>题 3</strong>：词向量有 512 个数，分给 8 个头，拼接后要正好回到 512。每个头的 q 应该有几个数？</p>
 <p><strong>作答</strong>：<strong>64</strong> ✓（512 ÷ 8 = 64）。这就是第 8 章 <span class="arithmatex">\(d_k=64\)</span> 的来源。</p>
+<p><img alt="多头：512 个数切成 8 份，各自做 attention，再拼回 512" src="../figures/13-multi-head-heads.png" />
+<em>图 13-1 · 512 个数分给 8 个头，各自做 64 维的 attention，拼接回 512 维再乘 W^O</em></p>
 <h3 id="l218l220">第四步：多头不多花力气（L218–L220）</h3>
 <ul>
 <li>单头：<span class="arithmatex">\(W^Q\)</span> 是 512 × 512。</li>

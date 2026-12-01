@@ -118,6 +118,8 @@ jupyter lab ch04_weighted_average.ipynb</code></pre><p>也可以下载后直接�
 <h3 id="_3">结果说明什么</h3>
 <p>算完两个位置，"她"得到新向量 <strong>[6.25, 8.75]</strong>：比较像女生，并且很确定是人。读完这句话后，模型对"她"的理解，大部分是从小红那里取来的信息。</p>
 <p><strong>attention 的作用：每个词通过"看"别的词，更新自己的含义。</strong></p>
+<p><img alt="按比例取信息：三个向量缩短后首尾相接" src="../figures/04-weighted-average-vectors.png" />
+<em>图 4-1 · 三个信息向量乘上比例后首尾相接，终点 [6.25, 8.75] 就是“她”的新向量</em></p>
 <h3 id="attention_1">attention 的完整四步</h3>
 <blockquote>
 <p><strong>词变向量 → 点积打分 → softmax 分比例 → 按比例取信息</strong></p>
@@ -128,6 +130,8 @@ jupyter lab ch04_weighted_average.ipynb</code></pre><p>也可以下载后直接�
 <li>用 softmax 把分数变成比例，小红占大头（第 3 章）</li>
 <li>按比例把各个词的信息拿过来，主要拿小红的（本章）</li>
 </ol>
+<p><img alt="attention 的四步（第 1–4 章）" src="../figures/04-weighted-average-pipeline.png" />
+<em>图 4-2 · 词变向量 → 点积打分 → softmax 分比例 → 按比例取信息</em></p>
 <h2 id="_4">公式</h2>
 <div class="arithmatex">\[\mathbf o = p_1\mathbf v_1 + p_2\mathbf v_2 + \dots + p_n\mathbf v_n = \sum_{j=1}^{n} p_j\,\mathbf v_j\]</div>
 <ul>

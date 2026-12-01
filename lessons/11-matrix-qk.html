@@ -123,6 +123,8 @@ jupyter lab ch11_matrix_qk.ipynb</code></pre><p>也可以下载后直接用 VS C
 </table>
 <p>例：小明那一行：[1,0]·[1,0] = 1，[1,0]·[0,2] = 0，[1,0]·[1,1] = 1。</p>
 <p><strong><span class="arithmatex">\(QK^\top\)</span> 算出来的就是这张表。</strong> 第 i 行第 j 列 = 第 i 个词的 q 和第 j 个词的 k 的点积。（<span class="arithmatex">\(^\top\)</span> 是什么，见<a href="../lessons/12-transpose-formula.html">第 12 章</a>。）</p>
+<p><img alt="分数表 QKᵀ：行是谁去找，列是被找的是谁" src="../figures/11-matrix-qk-scores.png" />
+<em>图 11-1 · Q 的每一行和 Kᵀ 的每一列做点积，一次矩阵乘填满 3 × 3 的分数表</em></p>
 <h2 id="3-3">动画演示：一行一行填满 3 × 3 分数表</h2>
 <p><img alt="分数表 QKᵀ" src="../animations/11-matrix-qk.gif" /></p>
 <p>可交互版：<a href="../animations/11-matrix-qk.html">animations/11-matrix-qk.html</a>（要能点按钮、拖滑块，需要用本地服务打开，见 <a href="../animations/index.html">animations/README.md</a>"跑起来看"）。</p>

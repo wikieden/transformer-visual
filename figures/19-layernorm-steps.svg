@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">LayerNorm：先对齐中心，再统一宽窄</text>
+<text x="16.0" y="320.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">两位老师打分松紧不同：[80, 90, 100] 和 [50, 60, 70]。减平均值后都是 [−10, 0, 10]；再除以标准差 √(200/3) ≈ 8.16，都变成 [−1.22, 0, 1.22]。</text>
+<text x="110.0" y="75.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">原分数</text>
+<line x1="140.0" y1="70.0" x2="700.0" y2="70.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="140.0" y1="66.0" x2="140.0" y2="74.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="140.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">40</text>
+<line x1="300.0" y1="66.0" x2="300.0" y2="74.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="300.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">60</text>
+<line x1="460.0" y1="66.0" x2="460.0" y2="74.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="460.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">80</text>
+<line x1="620.0" y1="66.0" x2="620.0" y2="74.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="620.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">100</text>
+<circle cx="460.0" cy="60.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="540.0" cy="60.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="620.0" cy="60.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="220.0" cy="48.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="1.4"/>
+<circle cx="300.0" cy="48.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="1.4"/>
+<circle cx="380.0" cy="48.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="1.4"/>
+<text x="110.0" y="155.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">减平均值</text>
+<line x1="140.0" y1="150.0" x2="700.0" y2="150.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="140.0" y1="146.0" x2="140.0" y2="154.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="140.0" y="170.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">-15</text>
+<line x1="233.3" y1="146.0" x2="233.3" y2="154.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="233.3" y="170.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">-10</text>
+<line x1="326.7" y1="146.0" x2="326.7" y2="154.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="326.7" y="170.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">-5</text>
+<line x1="420.0" y1="146.0" x2="420.0" y2="154.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="420.0" y="170.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<line x1="513.3" y1="146.0" x2="513.3" y2="154.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="513.3" y="170.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">5</text>
+<line x1="606.7" y1="146.0" x2="606.7" y2="154.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="606.7" y="170.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">10</text>
+<line x1="700.0" y1="146.0" x2="700.0" y2="154.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="700.0" y="170.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">15</text>
+<circle cx="233.3" cy="140.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="420.0" cy="140.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="606.7" cy="140.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="233.3" cy="128.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="1.4"/>
+<circle cx="420.0" cy="128.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="1.4"/>
+<circle cx="606.7" cy="128.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="1.4"/>
+<text x="110.0" y="235.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">÷ 标准差</text>
+<line x1="140.0" y1="230.0" x2="700.0" y2="230.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="186.7" y1="226.0" x2="186.7" y2="234.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="186.7" y="250.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">-1.5</text>
+<line x1="264.4" y1="226.0" x2="264.4" y2="234.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="264.4" y="250.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">-1</text>
+<line x1="342.2" y1="226.0" x2="342.2" y2="234.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="342.2" y="250.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">-0.5</text>
+<line x1="420.0" y1="226.0" x2="420.0" y2="234.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="420.0" y="250.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<line x1="497.8" y1="226.0" x2="497.8" y2="234.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="497.8" y="250.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">0.5</text>
+<line x1="575.6" y1="226.0" x2="575.6" y2="234.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="575.6" y="250.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<line x1="653.3" y1="226.0" x2="653.3" y2="234.0" stroke="#6b7280" stroke-width="1.4"/>
+<text x="653.3" y="250.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="middle" font-weight="normal">1.5</text>
+<circle cx="229.5" cy="220.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="420.0" cy="220.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="610.5" cy="220.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="229.5" cy="208.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="1.4"/>
+<circle cx="420.0" cy="208.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="1.4"/>
+<circle cx="610.5" cy="208.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="1.4"/>
+<line x1="730.0" y1="66.0" x2="752.0" y2="66.0" stroke="#2563eb" stroke-width="2.5"/>
+<text x="758.0" y="70.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="start" font-weight="normal">A 老师（松）</text>
+<line x1="730.0" y1="84.0" x2="752.0" y2="84.0" stroke="#ea580c" stroke-width="2.5"/>
+<text x="758.0" y="88.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="start" font-weight="normal">B 老师（严）</text>
+</svg>

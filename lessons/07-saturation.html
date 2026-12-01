@@ -114,6 +114,8 @@ jupyter lab ch07_saturation.ipynb</code></pre><p>也可以下载后直接用 VS 
 </table>
 <p>比例已经被推到尽头（100%），再怎么调分数都纹丝不动，模型看不出哪个方向更好，<strong>学不动了</strong>。就像音量旋钮已经拧到最大，再拧也听不出区别。</p>
 <p>这叫 <strong>softmax 饱和（saturation）</strong>，"满了、到头了"的意思。</p>
+<p><img alt="饱和：分数调高 1 分，比例还变多少" src="../figures/07-saturation-curve.png" />
+<em>图 7-1 · 小红的分数越往右，比例越贴近 1、斜率越接近 0：调高 1 分几乎没变化，梯度没了就学不动</em></p>
 <h3 id="_4">饱和 ≠ 过拟合</h3>
 <table>
 <thead>

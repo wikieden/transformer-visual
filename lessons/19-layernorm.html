@@ -251,6 +251,8 @@ jupyter lab ch19_layernorm.ipynb</code></pre><p>也可以下载后直接用 VS C
 <p><span class="arithmatex">\(\varepsilon\)</span> 是一个很小的数，常用 <span class="arithmatex">\(10^{-5}\)</span> = 0.00001（CS336 handout §3.5.1 L963–L964："ε is a hyperparameter that is often fixed at 1e-5"）。平时它小到可以忽略，σ² = 100 时加上 0.00001 几乎不变；只在 σ² 接近 0 的时候兜底，保证分母不是 0。</p>
 <p><strong>这一步对照原文</strong>：LayerNorm 论文 Eq. (2)（<code>layernorm-1607.06450.txt</code> L83–L89）就是"减 μ，再除以 σ"：<span class="arithmatex">\(\bar a_i = \frac{g_i}{\sigma_i}(a_i - \mu_i)\)</span>。式子前面还有一个 <span class="arithmatex">\(g_i\)</span>，下一步再讲。</p>
 <p><strong>一句话</strong>：先减平均值（中心对齐），再除以标准差（宽窄统一），分母里加个很小的 ε 防止除以 0。</p>
+<p><img alt="LayerNorm：先对齐中心，再统一宽窄" src="../figures/19-layernorm-steps.png" />
+<em>图 19-1 · 两位老师的分数先减平均值对齐中心，再除以标准差统一宽窄，最后完全重合</em></p>
 <h3 id="2026-11-06_2">第四步：整理完再"放大、挪动"：γ 和 β（2026-11-06）</h3>
 <p><strong>接第三步</strong>：减平均值、除以标准差以后，每个词的 512 个数都被压成"平均 0、方差 1"。可这个标准是我们硬定的，模型未必想要。也许第 37 个位置的数，模型希望它大一点；第 200 个位置，希望它整体偏正一点。一刀切地全压成同一个范围，可能把有用的信息也压掉了。</p>
 <p><strong>办法：整理完以后，每个位置再乘一个数、加一个数，这两个数让模型自己学。</strong></p>
@@ -346,6 +348,8 @@ jupyter lab ch19_layernorm.ipynb</code></pre><p>也可以下载后直接用 VS C
 <p>pre-LN 的好处：第 18 章说残差流是 <span class="arithmatex">\(x_L = x_0 + s_1 + \dots + s_L\)</span>，是一条从输入直通输出的"高速公路"。pre-LN 让这条路上<strong>一个 LayerNorm 都没有</strong>，干干净净。CS336 handout §3.5（L937–L951）的说法是 a clean "residual stream" without any normalization，被认为能让梯度传得更顺；还要在<strong>最后一个 block 之后补一个 LayerNorm</strong>（"an additional layer normalization after the final Transformer block"），因为主干一路没整理过，交给输出层之前要整理一次。</p>
 <p>Pre-LN 论文（Xiong et al. 2020，<code>preln-on-layer-normalization-2002.04745.txt</code> 摘要 L15–L39）给了理由：post-LN 在训练刚开始时，靠近输出那几层的梯度很大，必须先用很小的学习率慢慢热身（learning rate warm-up），否则训练会不稳；pre-LN 一开始梯度就很规矩，可以不要这个热身。</p>
 <p><strong>一句话</strong>：post-LN 是"加完再整理"，主干每层都被整理；pre-LN 是"先整理一份给子层看，批注加回原件"，主干保持干净，现在的大模型都用它。</p>
+<p><img alt="LayerNorm 放在哪：post-LN vs pre-LN" src="../figures/19-layernorm-pre-post.png" />
+<em>图 19-2 · post-LN 整理的是主干；pre-LN 只整理子层的输入，主干上的 x 原样往上走</em></p>
 <h3 id="rmsnorm2026-11-06">第六步：RMSNorm：只缩放、不挪中心的简化版（2026-11-06）</h3>
 <p><strong>接前面四步</strong>：LayerNorm 做了两件事。</p>
 <ol>

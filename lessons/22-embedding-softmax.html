@@ -302,6 +302,8 @@ jupyter lab ch22_embedding_softmax.ipynb</code></pre><p>也可以下载后直接
 </ul>
 <p>现在的大模型有的共用（如 GPT-2），有的分开（如 LLaMA），都是取舍。</p>
 <p><strong>一句话</strong>：输入查表和输出打分用的是同一张表 E；输出时，h 和每个词的那一行做点积，越像分越高。</p>
+<p><img alt="一本字典两种查法：输入查行，输出用整张表打分" src="../figures/22-embedding-softmax-lookup.png" />
+<em>图 22-1 · 同一张表 E：输入时按编号取一行，输出时拿 h 和每一行做点积再 softmax</em></p>
 <h3 id="sqrtd_model2026-11-08">第四步：查表后乘 <span class="arithmatex">\(\sqrt{d_{model}}\)</span>（2026-11-08）</h3>
 <p><strong>原文</strong>（L259）："In the embedding layers, we multiply those weights by <span class="arithmatex">\(\sqrt{d_{model}}\)</span>"。也就是查表取出的那一行，每个数都乘 <span class="arithmatex">\(\sqrt{512} \approx 22.6\)</span>，然后才加位置编码：</p>
 <div class="arithmatex">\[\mathbf{x}_{\text{进第 1 层}} = \sqrt{d_{model}}\cdot E[i] + PE_{pos}\]</div>

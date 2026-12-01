@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">LayerNorm 放在哪：post-LN vs pre-LN</text>
+<text x="16.0" y="290.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">post-LN（原论文）：先加残差再整理，主干上的 x 每层都被 LN 改一遍。pre-LN（现在的大模型）：只整理子层的输入，主干上的 x 原样往上走，批注加在上面。</text>
+<text x="220.0" y="50.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">post-LN：LN(x + Sublayer(x))</text>
+<line x1="80.0" y1="250.0" x2="80.0" y2="70.0" stroke="#1f2937" stroke-width="2.5"/>
+<text x="80.0" y="268.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">x</text>
+<rect x="150.0" y="170.0" width="140.0" height="36.0" rx="8" fill="#e0ecff" stroke="#2563eb" stroke-width="1.4" opacity="1"/>
+<text x="220.0" y="191.9" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Sublayer</text>
+<line x1="80.0" y1="230.0" x2="150.0" y2="188.0" stroke="#6b7280" stroke-width="1.6"/>
+<polygon points="150.0,188.0 145.4,195.7 141.0,188.5" fill="#6b7280" stroke="#6b7280" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<line x1="290.0" y1="188.0" x2="92.0" y2="150.0" stroke="#6b7280" stroke-width="1.6"/>
+<polygon points="92.0,150.0 100.6,147.3 99.0,155.6" fill="#6b7280" stroke="#6b7280" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="80.0" cy="150.0" r="11" fill="#fff" stroke="#1f2937" stroke-width="1.4"/>
+<text x="80.0" y="155.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">+</text>
+<rect x="40.0" y="95.0" width="80.0" height="36.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4" opacity="1"/>
+<text x="80.0" y="116.9" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">LN</text>
+<text x="140.0" y="75.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11" fill="#dc2626" text-anchor="start" font-weight="normal">主干每层都被整理</text>
+<text x="650.0" y="50.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pre-LN：x + Sublayer(LN(x))</text>
+<line x1="510.0" y1="250.0" x2="510.0" y2="70.0" stroke="#1f2937" stroke-width="2.5"/>
+<text x="510.0" y="268.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">x</text>
+<rect x="580.0" y="190.0" width="80.0" height="36.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4" opacity="1"/>
+<text x="620.0" y="211.9" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">LN</text>
+<rect x="580.0" y="130.0" width="140.0" height="36.0" rx="8" fill="#e0ecff" stroke="#2563eb" stroke-width="1.4" opacity="1"/>
+<text x="650.0" y="151.9" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Sublayer</text>
+<line x1="510.0" y1="230.0" x2="580.0" y2="208.0" stroke="#6b7280" stroke-width="1.6"/>
+<polygon points="580.0,208.0 573.7,214.4 571.2,206.4" fill="#6b7280" stroke="#6b7280" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<line x1="620.0" y1="190.0" x2="650.0" y2="166.0" stroke="#6b7280" stroke-width="1.6"/>
+<polygon points="650.0,166.0 646.4,174.3 641.2,167.7" fill="#6b7280" stroke="#6b7280" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<line x1="720.0" y1="148.0" x2="522.0" y2="100.0" stroke="#6b7280" stroke-width="1.6"/>
+<polygon points="522.0,100.0 530.7,97.8 528.7,106.0" fill="#6b7280" stroke="#6b7280" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="510.0" cy="100.0" r="11" fill="#fff" stroke="#1f2937" stroke-width="1.4"/>
+<text x="510.0" y="105.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">+</text>
+<text x="530.0" y="75.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11" fill="#16a34a" text-anchor="start" font-weight="normal">主干不被整理</text>
+</svg>

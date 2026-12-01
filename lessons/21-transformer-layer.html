@@ -178,6 +178,8 @@ $$\text{输出} = \text{LayerNorm}\big(b + \text{FFN}(b)\big)\]</div>
 </ul>
 <p><strong>形状</strong>：每个译文词进来 512 个数，出去还是 512 个数。decoder 也叠 N = 6 层（L137）。工序 ② 的 K、V 每一层都用 <strong>同一份</strong> encoder 最终输出。</p>
 <p><strong>一句话</strong>：decoder 层 = 看自己写过的（带 mask）→ 回头查原文（Q 自己出，K、V 原文出）→ 消化；每道之后都加回、调范围。</p>
+<p><img alt="encoder 层和 decoder 层：每道工序外面都套“+ 残差、LayerNorm”" src="../figures/21-transformer-layer-layers.png" />
+<em>图 21-1 · encoder 层两道工序、decoder 层三道，每道外面都套“+ 残差、LayerNorm”；查原文用的 K、V 来自 encoder</em></p>
 <h3 id="attention-2026-11-07">第三步：三种 attention 放在一起看：谁提问、查谁、能不能看全（2026-11-07）</h3>
 <p><strong>类比：三种会。</strong> 论文 L223 说 Transformer 用了"three different ways"的 multi-head attention。三种用法的算法完全一样，都是第 12 章的公式 1：softmax(QKᵀ / √d_k) V。不同的只有两点：<strong>Q、K、V 从哪来</strong>，<strong>要不要 mask</strong>。</p>
 <table>

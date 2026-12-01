@@ -121,6 +121,8 @@ jupyter lab ch10_matrix_transform.ipynb</code></pre><p>也可以下载后直接�
 <p>这张数字表就叫<strong>矩阵（matrix）</strong>，记作 <span class="arithmatex">\(W\)</span>（W = weight，权重）。它有 3 行 × 2 列：行数 = 原向量的长度，列数 = 新向量的长度。</p>
 <p><strong>向量乘矩阵 = 向量和矩阵的每一列各做一次点积</strong>，结果排成新向量：</p>
 <div class="arithmatex">\[\mathbf x W = [\ \mathbf x\cdot\text{第 1 列},\ \ \mathbf x\cdot\text{第 2 列}\ ]\]</div>
+<p><img alt="向量乘矩阵：和每一列各做一次点积" src="../figures/10-matrix-transform-matrix.png" />
+<em>图 10-1 · 苹果 [7, 5, 8] 和矩阵的每一列各做一次点积，得到新向量 [5.1, 3.2]</em></p>
 <h3 id="wqwkwv">第三步：论文里的 <span class="arithmatex">\(W^Q\)</span>、<span class="arithmatex">\(W^K\)</span>、<span class="arithmatex">\(W^V\)</span></h3>
 <ul>
 <li>每个词向量 <span class="arithmatex">\(\mathbf x\)</span> 有 512 个数；</li>

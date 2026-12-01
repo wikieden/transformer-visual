@@ -72,7 +72,7 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <h1 id="transformer">从零读懂 Transformer · 讲义目录</h1>
 <blockquote>
 <p>在线阅读：<a href="https://wikieden.github.io/transformer-visual/">https://wikieden.github.io/transformer-visual/</a> · 续篇：《<a href="https://wikieden.github.io/beyond-transformer/">超越 Transformer</a>》<br />
-24 章 · 24 个动画（GIF + 可交互页面）· 69 张复习卡片 · 覆盖论文《Attention Is All You Need》第 3 节全部内容</p>
+24 章 · 24 个动画（GIF + 可交互页面）· 30 张静态图 · 69 张复习卡片 · 覆盖论文《Attention Is All You Need》第 3 节全部内容</p>
 </blockquote>
 <h2 id="_1">这本书讲什么</h2>
 <p>从"向量是一串数字"讲起，一步步走到 2017 年论文《Attention Is All You Need》（简称 AIAYN）第 3 节的完整 Transformer：词怎么变成向量、attention 怎么打分和取信息、为什么除以 <span class="arithmatex">\(\sqrt{d_k}\)</span>、多头、位置编码、因果 mask、残差、LayerNorm、FFN，最后拼成 encoder–decoder 全图，并讲清 embedding 与输出 softmax、计算复杂度、参数怎么数、学习率怎么排。</p>
@@ -85,6 +85,7 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <ul>
 <li><strong>一次一小步</strong>：每个概念按"白话类比 → 公式（每个符号说清楚怎么读）→ 小数字亲手算一遍"讲，算例都能在纸上验证。</li>
 <li><strong>每章一个动画</strong>：关键原理做成可交互页面，▶ 播放、→ 单步、↺ 从头开始，有滑块的可以拖动参数看结果怎么变；GIF 版直接嵌在正文里。</li>
+<li><strong>关键步骤配静态图</strong>：30 张图嵌在讲解里（图 N-k），把例子里的数字画出来：向量、点积、分数表、softmax 前后、号码牌、残差、LayerNorm、FFN、encoder / decoder 层、显存和学习率曲线。</li>
 <li><strong>对照原文</strong>：讲到论文的地方都标了本地文本的行号（如 L132–L133），引用原句，方便回查；每章末尾的延伸阅读精确到论文章节和行号。</li>
 <li><strong>保留真实的学习过程</strong>：练习与作答记录里是学习时的原话、对错和点评；答错、卡住的地方都变成了复习卡片。</li>
 <li><strong>术语不设门槛</strong>：缩写第一次出现就给英文全称并逐词解释（如 FFN = Feed-Forward Network：前馈 / 网络），全书缩写见 <a href="../lessons/appendix-glossary.html">缩写与术语表</a>。</li>

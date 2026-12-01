@@ -220,6 +220,8 @@ jupyter lab ch06_softmax_exp.ipynb</code></pre><p>也可以下载后直接用 VS
 </tbody>
 </table>
 <p>朴素版里"她"有 37.5% 的信息来自小明和苹果，混进了不相关的东西；softmax 里"她"几乎完全变成"小红"。</p>
+<p><img alt="为什么要先套 eˣ：朴素比例 vs softmax" src="../figures/06-softmax-exp-compare.png" />
+<em>图 6-1 · 灰：朴素比例（分数 ÷ 总分），有负分时会出现负的注意力；蓝：softmax，都是正数，差距也拉开了</em></p>
 <h3 id="_3">小结</h3>
 <p>套 <span class="arithmatex">\(e^{x}\)</span> 的两个原因：</p>
 <ol>

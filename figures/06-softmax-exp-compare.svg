@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">为什么要先套 eˣ：朴素比例 vs softmax</text>
+<text x="16.0" y="360.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">左：分数里有负数，朴素比例会出现负的注意力（−0.167）；套 eˣ 后都是正数。右：同样 [2, 1, 5]，softmax 把差距拉开，小红从 0.625 升到 0.936。</text>
+<line x1="70.0" y1="233.1" x2="400.0" y2="233.1" stroke="#e5e7eb" stroke-width="1"/>
+<text x="64.0" y="237.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="end" font-weight="normal">-0.25</text>
+<line x1="70.0" y1="198.5" x2="400.0" y2="198.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="64.0" y="202.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="70.0" y1="129.2" x2="400.0" y2="129.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="64.0" y="133.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="end" font-weight="normal">0.5</text>
+<line x1="70.0" y1="60.0" x2="400.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="64.0" y="64.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="end" font-weight="normal">1</text>
+<line x1="70.0" y1="240.0" x2="400.0" y2="240.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="70.0" y1="60.0" x2="70.0" y2="240.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="70.0" y1="198.5" x2="400.0" y2="198.5" stroke="#1f2937" stroke-width="1"/>
+<rect x="86.5" y="152.3" width="36.3" height="46.2" rx="2" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<rect x="127.2" y="191.9" width="36.3" height="6.6" rx="2" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="104.1" y="148.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#1f2937" text-anchor="middle" font-weight="normal">0.333</text>
+<text x="145.9" y="187.9" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#2563eb" text-anchor="middle" font-weight="normal">0.047</text>
+<text x="125.0" y="262.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">小明</text>
+<rect x="196.5" y="198.5" width="36.3" height="23.1" rx="2" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<rect x="237.2" y="198.1" width="36.3" height="1.0" rx="2" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="214.1" y="235.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#1f2937" text-anchor="middle" font-weight="normal">-0.167</text>
+<text x="255.9" y="194.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#2563eb" text-anchor="middle" font-weight="normal">0.002</text>
+<text x="235.0" y="262.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">苹果</text>
+<rect x="306.5" y="83.1" width="36.3" height="115.4" rx="2" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<rect x="347.2" y="66.9" width="36.3" height="131.6" rx="2" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="324.1" y="79.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#1f2937" text-anchor="middle" font-weight="normal">0.833</text>
+<text x="365.9" y="62.9" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#2563eb" text-anchor="middle" font-weight="normal">0.950</text>
+<text x="345.0" y="262.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">小红</text>
+<text x="235.0" y="50.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">分数 [2, −1, 5]</text>
+<line x1="490.0" y1="198.5" x2="820.0" y2="198.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="484.0" y="202.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="490.0" y1="129.2" x2="820.0" y2="129.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="484.0" y="133.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="end" font-weight="normal">0.5</text>
+<line x1="490.0" y1="60.0" x2="820.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="484.0" y="64.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#6b7280" text-anchor="end" font-weight="normal">1</text>
+<line x1="490.0" y1="240.0" x2="820.0" y2="240.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="490.0" y1="60.0" x2="490.0" y2="240.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="490.0" y1="198.5" x2="820.0" y2="198.5" stroke="#1f2937" stroke-width="1"/>
+<rect x="506.5" y="163.8" width="36.3" height="34.6" rx="2" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<rect x="547.2" y="192.0" width="36.3" height="6.5" rx="2" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="524.1" y="159.8" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#1f2937" text-anchor="middle" font-weight="normal">0.25</text>
+<text x="565.9" y="188.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#2563eb" text-anchor="middle" font-weight="normal">0.047</text>
+<text x="545.0" y="262.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">小明</text>
+<rect x="616.5" y="181.2" width="36.3" height="17.3" rx="2" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<rect x="657.2" y="196.1" width="36.3" height="2.4" rx="2" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="634.1" y="177.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#1f2937" text-anchor="middle" font-weight="normal">0.125</text>
+<text x="675.9" y="192.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#2563eb" text-anchor="middle" font-weight="normal">0.017</text>
+<text x="655.0" y="262.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">苹果</text>
+<rect x="726.5" y="111.9" width="36.3" height="86.5" rx="2" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<rect x="767.2" y="68.8" width="36.3" height="129.6" rx="2" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="744.1" y="107.9" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#1f2937" text-anchor="middle" font-weight="normal">0.625</text>
+<text x="785.9" y="64.8" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="10.5" fill="#2563eb" text-anchor="middle" font-weight="normal">0.936</text>
+<text x="765.0" y="262.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">小红</text>
+<text x="655.0" y="50.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">分数 [2, 1, 5]</text>
+<line x1="300.0" y1="296.0" x2="322.0" y2="296.0" stroke="#6b7280" stroke-width="2.5"/>
+<text x="328.0" y="300.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="start" font-weight="normal">朴素：分数 ÷ 总分</text>
+<line x1="300.0" y1="316.0" x2="322.0" y2="316.0" stroke="#2563eb" stroke-width="2.5"/>
+<text x="328.0" y="320.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="start" font-weight="normal">softmax</text>
+</svg>

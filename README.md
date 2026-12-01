@@ -3,7 +3,7 @@
 **在线阅读：<https://wikieden.github.io/transformer-visual/>** · [讲义目录](https://wikieden.github.io/transformer-visual/lessons/index.html) · [全部动画](https://wikieden.github.io/transformer-visual/animations/index.html) · [复习卡片](https://wikieden.github.io/transformer-visual/review.html) · [全部讲义书](https://wikieden.github.io/ai-books/)
 
 > 在线阅读：<https://wikieden.github.io/transformer-visual/> · 续篇：《[超越 Transformer](https://wikieden.github.io/beyond-transformer/)》
-> 24 章 · 24 个动画（GIF + 可交互页面）· 69 张复习卡片 · 覆盖论文《Attention Is All You Need》第 3 节全部内容
+> 24 章 · 24 个动画（GIF + 可交互页面）· 30 张静态图 · 69 张复习卡片 · 覆盖论文《Attention Is All You Need》第 3 节全部内容
 
 ## 这本书讲什么
 
@@ -17,6 +17,7 @@
 
 - **一次一小步**：每个概念按"白话类比 → 公式（每个符号说清楚怎么读）→ 小数字亲手算一遍"讲，算例都能在纸上验证。
 - **每章一个动画**：关键原理做成可交互页面，▶ 播放、→ 单步、↺ 从头开始，有滑块的可以拖动参数看结果怎么变；GIF 版直接嵌在正文里。
+- **关键步骤配静态图**：30 张图嵌在讲解里（图 N-k），把例子里的数字画出来：向量、点积、分数表、softmax 前后、号码牌、残差、LayerNorm、FFN、encoder / decoder 层、显存和学习率曲线。
 - **对照原文**：讲到论文的地方都标了本地文本的行号（如 L132–L133），引用原句，方便回查；每章末尾的延伸阅读精确到论文章节和行号。
 - **保留真实的学习过程**：练习与作答记录里是学习时的原话、对错和点评；答错、卡住的地方都变成了复习卡片。
 - **术语不设门槛**：缩写第一次出现就给英文全称并逐词解释（如 FFN = Feed-Forward Network：前馈 / 网络），全书缩写见 [缩写与术语表](https://wikieden.github.io/transformer-visual/lessons/appendix-glossary.html)。
